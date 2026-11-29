@@ -75,7 +75,37 @@ nav {
 .hero h1 em { font-style: normal; color: var(--green); }
 .hero-desc { font-size: 1rem; color: var(--muted); max-width: 460px; line-height: 1.7; margin-bottom: 2rem; }
 .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
-.hero-logo { width: 100%; max-width: 520px; justify-self: center; }
+.hero-logo {
+  width: 100%;
+  max-width: 650px;
+  max-height: 78vh;
+  object-fit: contain;
+  object-position: center bottom;
+  justify-self: center;
+  align-self: end;
+}
+.hero-brand {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-bottom: 2.2rem;
+}
+.hero-brand-logo {
+  position: relative;
+  z-index: 1;
+  width: clamp(110px, 10vw, 150px);
+  height: auto;
+  flex: 0 0 auto;
+  opacity: 1;
+  pointer-events: none;
+  user-select: none;
+}
+.hero-brand .wordmark-xl {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+}
 
 .btn {
   display: inline-flex; align-items: center; gap: 0.5rem;
