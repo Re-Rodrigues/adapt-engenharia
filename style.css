@@ -201,7 +201,7 @@ footer { background: var(--navy); color: rgba(255,255,255,0.7); padding: 2rem; t
   section { padding: 5rem 1.5rem; }
   .hero { padding: 6.5rem 1.5rem 4rem; min-height: auto; }
   .hero-content { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-logo { order: -1; max-width: 280px; justify-self: start; }
+  .hero-logo { display: none; }
   .highlights { grid-template-columns: 1fr; }
   .highlights div { border-right: 0; border-bottom: 1px solid var(--border); }
   .info-grid, .servicos-grid, .contato-inner { grid-template-columns: 1fr; }
