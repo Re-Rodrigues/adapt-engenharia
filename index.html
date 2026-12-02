@@ -27,7 +27,6 @@
       <li><a href="#contato">Contato</a></li>
     </ul>
 
-    <a data-wa target="_blank" rel="noopener" class="nav-cta"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
   </nav>
 
   <header class="hero" id="inicio">
@@ -182,36 +181,94 @@
   </section>
 
   <section id="contato">
-    <div class="section-num">03 — Contato</div>
-    <h2 class="section-title">Vamos conversar</h2>
-
     <div class="contato-inner">
-      <form id="form-contato" class="fade-in">
-        <input type="text" name="nome" placeholder="Seu nome*" required />
-        <input type="tel" name="telefone" placeholder="Seu telefone*" required />
-        <input type="email" name="email" placeholder="Seu e-mail" />
-        <textarea name="mensagem" rows="4" placeholder="Conte o que você precisa*" required></textarea>
-        <button type="submit" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> Enviar pelo WhatsApp</button>
-      </form>
+      <div class="contato-info fade-in">
+        <div class="section-num">03 — Contato</div>
+        <div class="contato-titulo">
+          <span></span>
+          <h2 class="section-title">Seu próximo projeto<br />começa aqui.</h2>
+        </div>
+        <p class="contato-desc">Entre em contato com nossa equipe e descubra<br />como podemos ajudar a realizar seu projeto.</p>
 
-      <div class="contato-links fade-in">
-        <p class="contato-desc">Ou, se preferir, fale direto com a nossa equipe:</p>
-
-        <a data-wa target="_blank" rel="noopener" class="contato-link">
-          <i class="fa-brands fa-whatsapp"></i> (32) 98843-8493
-        </a>
-        <a href="https://www.instagram.com/adapt_engenharia/" target="_blank" rel="noopener" class="contato-link">
-          <i class="fa-brands fa-instagram"></i> @adapt_engenharia
-        </a>
-        <a href="mailto:contato@adaptengenharia.com.br" class="contato-link">
-          <i class="fa-solid fa-envelope"></i> contato@adaptengenharia.com.br
-        </a>
+        <div class="contato-links">
+          <a data-wa target="_blank" rel="noopener" class="contato-link">
+            <span class="contato-icon whatsapp-icon"><i class="fa-brands fa-whatsapp"></i></span>
+            <span><small>Telefone / WhatsApp</small><strong>(32) 98843-8493</strong></span>
+          </a>
+          <a href="mailto:contato@adaptengenharia.com.br" class="contato-link">
+            <span class="contato-icon"><i class="fa-regular fa-envelope"></i></span>
+            <span><small>E-mail</small><strong>contato@adaptengenharia.com.br</strong></span>
+          </a>
+          <a href="https://www.instagram.com/adapt_engenharia/" target="_blank" rel="noopener" class="contato-link">
+            <span class="contato-icon instagram-icon"><i class="fa-brands fa-instagram"></i></span>
+            <span><small>Instagram</small><strong>@adapt_engenharia</strong></span>
+          </a>
+        </div>
       </div>
+
+      <form id="form-contato" class="fade-in">
+        <h3>Solicite um orçamento</h3>
+        <p>Preencha seus dados e fale com um especialista.</p>
+
+        <div class="form-row">
+          <label>
+            <span>Nome completo</span>
+            <input type="text" name="nome" placeholder="Seu nome" required />
+          </label>
+          <label>
+            <span>Telefone</span>
+            <input type="tel" name="telefone" placeholder="(00) 00000-0000" required />
+          </label>
+        </div>
+
+        <label>
+          <span>E-mail</span>
+          <input type="email" name="email" placeholder="Seu melhor e-mail" />
+        </label>
+
+        <label>
+          <span>Como podemos ajudar?</span>
+          <textarea name="mensagem" rows="2" placeholder="Conte um pouco sobre seu projeto..." required></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Solicitar orçamento <i class="fa-solid fa-arrow-right"></i></button>
+        <small class="form-nota">Atendimento diretamente pelo WhatsApp.</small>
+      </form>
     </div>
   </section>
 
   <footer>
-    <p>© 2026 Adapt Engenharia. Todos os direitos reservados.</p>
+    <div class="footer-main">
+      <div class="footer-brand">
+        <strong>ADAPT</strong>
+        <small>ENGENHARIA</small>
+        <p>Soluções em engenharia com<br />responsabilidade, qualidade e<br />compromisso com seu projeto.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/adapt_engenharia/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:contato@adaptengenharia.com.br" aria-label="E-mail"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-nav" aria-label="Navegação do rodapé">
+        <h3>Navegação</h3>
+        <a href="#inicio">Início</a>
+        <a href="#informacoes">Sobre nós</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#informacoes">Projetos realizados</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Fale conosco</h3>
+        <a data-wa target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> (32) 98843-8493</a>
+        <a href="mailto:contato@adaptengenharia.com.br"><i class="fa-regular fa-envelope"></i> contato@adaptengenharia.com.br</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Adapt Engenharia. Todos os direitos reservados.</p>
+      <a href="#">Política de privacidade</a>
+    </div>
   </footer>
 
   <a data-wa target="_blank" rel="noopener" class="wa-float" aria-label="Falar no WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
